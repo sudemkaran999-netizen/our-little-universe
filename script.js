@@ -113,3 +113,27 @@ function sendLove() {
         }, 2500);
     }
 }
+
+/* DIGITAL LOVE JAR */
+
+function openLoveJar() {
+
+    const messages = [
+        "Bugün de iyi ki varsın. 💙",
+        "Seninle keşfedilecek daha çok güzel şey var. 🌙",
+        "Bir gün bütün bu hayallerimizi yaşayacağız. ✨",
+        "Bu küçük evrenin en güzel yıldızı sensin. ⭐",
+        "Sana anlatacağım daha çok hikâyem var. 💌",
+        "Her güzel dileğimin içinde sen varsın. 🪷",
+        "Gelecekteki güzel anılarımıza şimdiden selam olsun. 💗",
+        "İyi ki yollarımız kesişmiş. 💙"
+    ];
+
+    const randomIndex = Math.floor(Math.random() * messages.length);
+
+    const messageBox = document.getElementById("jar-message");
+
+    if (messageBox) {
+        messageBox.textContent = messages[randomIndex];
+    }
+}
