@@ -140,23 +140,83 @@ function openLoveJar() {
 
 const quizQuestions = [
     {
-        question: "Ortak kullandığımız kalp rengi hangisi?",
-        options: ["❤️ Kırmızı", "💙 Mavi", "💜 Mor"],
+        question: "Sevgilimin en sevdiği renk hangisi?",
+        options: ["💙 Mavi", "❤️ Kırmızı", "💜 Mor"],
         correct: 1
     },
     {
-        question: "İkimizin de sevdiği takım hangisi?",
-        options: ["Fenerbahçe", "Beşiktaş", "Galatasaray"],
+        question: "Sevgilimin tuttuğu takım hangisi?",
+        options: ["Galatasaray ❤️💛", "Fenerbahçe 💛💙", "Beşiktaş 🖤🤍"],
+        correct: 0
+    },
+    {
+        question: "İlk konuşmaya başladığımız tarih hangisi?",
+        options: ["14 Kasım 2026", "11 Kasım 2026", "30 Kasım 2026"],
+        correct: 1
+    },
+    {
+        question: "Sevgili olduğumuz tarih hangisi?",
+        options: ["11 Kasım 2026", "20 Kasım 2026", "14 Kasım 2026"],
         correct: 2
     },
     {
-        question: "Birlikte en çok ne yapmayı hayal ediyoruz?",
+        question: "Sevgilimin sevdiği yemek hangisi?",
+        options: ["Pizza", "Salçalı makarna", "Hamburger"],
+        correct: 1
+    },
+    {
+        question: "Birlikte ne yapmayı hayal ediyoruz?",
         options: [
-            "Birlikte yemek yapmak 🍝",
-            "Birlikte ders çalışmak 📚",
-            "Birlikte uyumak 🌙"
+            "Deniz kenarında oturmak 🌊",
+            "Dağa tırmanmak 🏔️",
+            "Alışveriş yapmak 🛍️"
         ],
         correct: 0
+    },
+    {
+        question: "Sevgilimin kullandığı kalp rengi hangisi?",
+        options: ["❤️ Kırmızı", "💜 Mor", "💙 Mavi"],
+        correct: 2
+    },
+    {
+        question: "Sevgilimin bana hitap şekli hangisi?",
+        options: ["Canım", "Aşkım", "Tatlım"],
+        correct: 1
+    },
+    {
+        question: "Sevgilimin en sevdiği takımın adı nedir?",
+        options: ["Trabzonspor", "Beşiktaş", "Galatasaray"],
+        correct: 2
+    },
+    {
+        question: "İlk konuşmamız hangi ayda başladı?",
+        options: ["Kasım", "Aralık", "Ekim"],
+        correct: 0
+    },
+    {
+        question: "Sevgilimin en sevdiği renk hangisiydi?",
+        options: ["Sarı", "Kırmızı", "Mavi"],
+        correct: 1
+    },
+    {
+        question: "Birlikte yapmak istediğimiz şey nerede?",
+        options: ["Ormanda", "Deniz kenarında", "Dağda"],
+        correct: 1
+    },
+    {
+        question: "İlk konuşmamız hangi gündü?",
+        options: ["11 Kasım", "14 Kasım", "21 Kasım"],
+        correct: 0
+    },
+    {
+        question: "Sevgili olduğumuz ay hangisi?",
+        options: ["Ekim", "Aralık", "Kasım"],
+        correct: 2
+    },
+    {
+        question: "Bu küçük evren kimin için hazırlandı?",
+        options: ["Herkes için", "Nisa için 💙", "Kendim için"],
+        correct: 1
     }
 ];
 
@@ -184,10 +244,10 @@ function showQuizQuestion() {
             if (index === question.correct) {
                 quizPoints++;
                 document.getElementById("quiz-feedback").textContent =
-                    "Doğru cevap! 💙";
+                    "Doğru cevap! Beni çok iyi tanıyorsun! 💙";
             } else {
                 document.getElementById("quiz-feedback").textContent =
-                    "Bu sefer olmadı, canın sağ olsun! ✨";
+                    "Bu sefer olmadı aşkım, tekrar deneyebiliriz! 💗";
             }
 
             optionsBox.querySelectorAll("button").forEach(btn => {
@@ -219,17 +279,20 @@ function showQuizQuestion() {
 }
 
 function showQuizResult() {
-    document.getElementById("quiz-progress").textContent = "Oyun Tamamlandı!";
+    document.getElementById("quiz-progress").textContent = "Yarışma Tamamlandı!";
+
     document.getElementById("quiz-question").textContent =
-        `3 sorudan ${quizPoints} doğru cevap verdin! 💙`;
+        `${quizQuestions.length} sorudan ${quizPoints} doğru cevap verdin! 💙`;
 
     document.getElementById("quiz-options").innerHTML =
         '<button class="quiz-option" onclick="restartQuiz()">Tekrar Oyna ↻</button>';
 
     document.getElementById("quiz-feedback").textContent =
-        quizPoints === 3
-            ? "Bizim küçük evrenimizi çok iyi tanıyorsun! 🌌"
-            : "Birlikte öğreneceğimiz daha çok güzel şey var! 💗";
+        quizPoints === 15
+            ? "Beni benden bile iyi tanıyorsun! İyi ki sen! 💙"
+            : quizPoints >= 10
+                ? "Beni gerçekten çok iyi tanıyorsun! 💗"
+                : "Birlikte öğreneceğimiz daha çok şey var! 💜";
 }
 
 function restartQuiz() {
@@ -241,3 +304,4 @@ function restartQuiz() {
 document.addEventListener("DOMContentLoaded", function () {
     showQuizQuestion();
 });
+
