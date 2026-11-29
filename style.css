@@ -1031,3 +1031,80 @@ footer span {
     }
 }
 
+/* BİZİ NE KADAR TANIYORSUN OYUNU */
+.quiz-section {
+    max-width: 750px;
+    margin: 70px auto;
+    padding: 30px 20px;
+    text-align: center;
+    color: #e8eaff;
+}
+
+.quiz-section h2 {
+    color: #b9caff;
+    font-size: 28px;
+    text-shadow: 0 0 15px #718cff;
+}
+
+.quiz-intro {
+    color: #c7c9ed;
+    margin: 15px 0 30px;
+    font-style: italic;
+}
+
+.quiz-box {
+    background: linear-gradient(145deg, #1b2949, #293b63);
+    border: 1px solid #829bda;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 0 25px #536da644;
+}
+
+#quiz-progress {
+    color: #a9c5ff;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+#quiz-question {
+    color: #e4eaff;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.quiz-option {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 12px auto;
+    padding: 15px;
+    border: 1px solid #829bda;
+    border-radius: 12px;
+    background: #263b63;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz-option:hover {
+    background: #405b91;
+    transform: translateY(-3px);
+}
+
+.quiz-option:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+#quiz-feedback {
+    color: #b9caff;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#quiz-score {
+    color: #dce5ff;
+    margin-top: 12px;
+}
+
