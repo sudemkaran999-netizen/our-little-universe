@@ -1320,4 +1320,11 @@ footer span {
     from { opacity: 0.6; }
     to { opacity: 1; }
 }
-
+.galaxy-kitty img {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    filter: drop-shadow(0 0 15px #ff9bdc);
+    border-radius: 15px;
+}
