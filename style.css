@@ -906,3 +906,18 @@ footer span {
     border-bottom: 1px solid #829bda66;
 }
 
+.love-letter:not([open]) summary::before {
+    content: "💙";
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+    filter: drop-shadow(0 0 8px #8ebaff);
+}
+
+.love-letter:not([open]) summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
