@@ -870,3 +870,39 @@ footer span {
     }
 }
 
+/* MEKTUP ZARFI GÖRÜNÜMÜ */
+.love-letter {
+    position: relative;
+    background: linear-gradient(145deg, #172746, #263b63);
+    border: 1px solid #91a9e8;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.love-letter:not([open]) {
+    min-height: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(135deg, transparent 49.5%, #829bda55 50%, transparent 50.5%),
+        linear-gradient(225deg, transparent 49.5%, #829bda55 50%, transparent 50.5%),
+        linear-gradient(145deg, #1d3155, #304875);
+}
+
+.love-letter:not([open]) summary {
+    width: 100%;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 12px #a9c5ff;
+}
+
+.love-letter[open] {
+    box-shadow: 0 0 35px #829bda55;
+}
+
+.love-letter[open] summary {
+    border-bottom: 1px solid #829bda66;
+}
+
