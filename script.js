@@ -9,7 +9,6 @@ for (let i = 0; i < 100; i++) {
 
     star.className = "star";
     star.textContent = "✦";
-
     star.style.left = Math.random() * 100 + "%";
     star.style.top = Math.random() * 100 + "%";
     star.style.animationDelay = Math.random() * 4 + "s";
@@ -18,8 +17,16 @@ for (let i = 0; i < 100; i++) {
 }
 
 const moon = document.createElement("div");
-
 moon.className = "moon";
 moon.textContent = "🌙";
-
 document.body.appendChild(moon);
+
+const enterButton = document.getElementById("enter-button");
+const welcomeScreen = document.getElementById("welcome-screen");
+const mainContent = document.getElementById("main-content");
+
+enterButton.addEventListener("click", function () {
+    welcomeScreen.style.display = "none";
+    mainContent.style.display = "block";
+});
+
