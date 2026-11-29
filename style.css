@@ -921,3 +921,30 @@ footer span {
     justify-content: center;
 }
 
+/* MEKTUP KAĞIDI EFEKTİ */
+.letter-content {
+    background: linear-gradient(
+        145deg,
+        #f0eaff,
+        #dce7ff,
+        #e9e4ff
+    );
+    color: #28365c;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 20px;
+    box-shadow: inset 0 0 25px #829bda33,
+                0 0 20px #829bda33;
+    line-height: 2;
+}
+
+.letter-content p {
+    color: #28365c;
+}
+
+.letter-ending {
+    color: #435fba;
+    text-shadow: 0 0 8px #9eb8ff;
+    font-size: 21px;
+}
+
