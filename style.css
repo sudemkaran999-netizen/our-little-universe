@@ -712,3 +712,79 @@ footer span {
     letter-spacing: 10px;
 }
 
+/* DIGITAL LOVE JAR */
+
+.jar-section {
+    max-width: 750px;
+    margin: 90px auto;
+    padding: 40px 20px;
+}
+
+.jar-heading span {
+    font-size: 40px;
+}
+
+.jar-heading h2 {
+    margin-top: 20px;
+    color: #e0e7ff;
+    font-size: clamp(27px, 5vw, 36px);
+    text-shadow: 0 0 18px #829dff;
+}
+
+.jar-heading p {
+    margin-top: 18px;
+    color: #bdc9ef;
+    line-height: 1.8;
+}
+
+.jar-container {
+    margin-top: 40px;
+    padding: 40px 20px;
+    border: 1px solid #829dff77;
+    border-radius: 28px;
+    background: linear-gradient(145deg, #17264bcc, #29204dcc);
+    box-shadow: 0 0 30px #536cff44;
+}
+
+.jar-icon {
+    font-size: 100px;
+    cursor: pointer;
+    transition: 0.3s;
+    filter: drop-shadow(0 0 15px #829dff66);
+}
+
+.jar-icon:hover {
+    transform: scale(1.15) rotate(8deg);
+}
+
+.jar-button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 15px 28px;
+    border: 1px solid #a9bcff;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #263d79, #6655a5);
+    color: white;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.jar-button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px #829dff88;
+}
+
+#jar-message {
+    max-width: 500px;
+    min-height: 65px;
+    margin: 30px auto 0;
+    padding: 20px;
+    border: 1px solid #829dff55;
+    border-radius: 18px;
+    background: #101b3d99;
+    color: #e0e7ff;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
