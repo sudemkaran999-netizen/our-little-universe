@@ -629,3 +629,86 @@ footer span {
     line-height: 1.8;
 }
 
+/* LOVE CENTER */
+
+.love-section {
+    max-width: 750px;
+    margin: 90px auto;
+    padding: 40px 20px;
+}
+
+.love-heading span {
+    font-size: 40px;
+}
+
+.love-heading h2 {
+    margin-top: 20px;
+    color: #e0e7ff;
+    font-size: clamp(28px, 5vw, 38px);
+    text-shadow: 0 0 18px #829dff;
+}
+
+.love-heading p {
+    margin-top: 18px;
+    color: #bdc9ef;
+    line-height: 1.8;
+}
+
+.love-card {
+    margin-top: 40px;
+    padding: 40px 20px;
+    border: 1px solid #b58bdb88;
+    border-radius: 28px;
+    background: linear-gradient(145deg, #17264bcc, #38234dcc);
+    box-shadow: 0 0 30px #a36bd944;
+}
+
+.big-heart {
+    font-size: 75px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.love-card h3 {
+    margin-top: 25px;
+    color: #e8e4ff;
+    font-size: 20px;
+}
+
+#love-button {
+    margin-top: 30px;
+    padding: 17px 30px;
+    border: 1px solid #e6b5ed;
+    border-radius: 35px;
+    background: linear-gradient(135deg, #7255a8, #a35e9b);
+    color: white;
+    font-size: 15px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #c17bd966;
+    transition: 0.3s;
+}
+
+#love-button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px #d99bea;
+}
+
+#love-message {
+    margin-top: 30px;
+    color: #e8dcff;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#heart-animation {
+    min-height: 45px;
+    margin-top: 20px;
+    font-size: 27px;
+    letter-spacing: 10px;
+}
+
