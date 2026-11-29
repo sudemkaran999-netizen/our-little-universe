@@ -434,13 +434,28 @@
 
     <h3>Nisa'nın Gizli Evreni</h3>
 
-    <p>
-        Yıldızların arasında sana sakladığım
-        çok güzel bir sürpriz var...
+    <p>Bu sürprizi açmak için küçük bir soruyu cevapla. 💙</p>
+
+    <p class="secret-hint">
+        İpucu: Benim en sevdiğim hitap...
     </p>
 
-    <div class="secret-decoration">
-        💗 ✨ 💙 ✨ 💗
+    <input
+        type="password"
+        id="secret-password"
+        placeholder="Şifreni yaz..."
+    >
+
+    <button onclick="openSecretUniverse()">
+        Sürprizi Aç 🎀
+    </button>
+
+    <p id="secret-error"></p>
+
+    <div id="secret-message" style="display:none;">
+        <h3>Hoş geldin, Nisa! 💗</h3>
+        <p>Bu küçük evrenin en güzel yıldızı sensin. ✨</p>
+        <div>🎀 💙 🌟 💗 🌟 💙 🎀</div>
     </div>
 </div>
 
