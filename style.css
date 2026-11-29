@@ -1008,3 +1008,26 @@ footer span {
     font-size: 14px;
 }
 
+.future-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+    width: 100%;
+}
+
+.future-card {
+    display: block !important;
+    background: linear-gradient(145deg, #1b2949, #293b63) !important;
+    border: 1px solid #718bc9 !important;
+    border-radius: 18px !important;
+    padding: 28px 20px !important;
+    box-shadow: 0 0 18px #536da633 !important;
+    text-align: center !important;
+}
+
+@media (max-width: 600px) {
+    .future-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
