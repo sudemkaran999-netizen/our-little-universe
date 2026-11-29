@@ -86,3 +86,30 @@ function showFlowerMessage(flower) {
         });
     }
 }
+
+/* LOVE CENTER */
+
+function sendLove() {
+    const messages = [
+        "İyi ki hayatımdasın. 💙",
+        "Bu küçük evrenin en güzel yıldızı sensin. ⭐",
+        "Sana söyleyecek güzel sözlerim hiç bitmeyecek. 🌙",
+        "Her gün seni biraz daha tanımak çok güzel. 💗",
+        "Seninle paylaşacağımız daha çok güzel anımız olsun. 🪷"
+    ];
+
+    const randomIndex = Math.floor(Math.random() * messages.length);
+
+    const messageBox = document.getElementById("love-message");
+    const animationBox = document.getElementById("heart-animation");
+
+    if (messageBox && animationBox) {
+        messageBox.textContent = messages[randomIndex];
+
+        animationBox.textContent = "💗 💙 💜 💗 💙";
+
+        setTimeout(function () {
+            animationBox.textContent = "";
+        }, 2500);
+    }
+}
