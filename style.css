@@ -1,0 +1,55 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #050b20, #101b3d, #17102d);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+h1 {
+    margin-top: 150px;
+    font-size: clamp(30px, 6vw, 55px);
+    letter-spacing: 4px;
+    color: #dce7ff;
+    text-shadow: 0 0 15px #829dff, 0 0 35px #536cff;
+}
+
+p {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #d8d9ff;
+    letter-spacing: 2px;
+}
+
+body::before {
+    content: "✦       ✧        ⋆       ✦        ✧";
+    position: fixed;
+    top: 15%;
+    left: 0;
+    width: 100%;
+    color: #dce7ff;
+    font-size: 25px;
+    letter-spacing: 20px;
+    opacity: 0.8;
+    animation: sparkle 3s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.3;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(12px);
+    }
+}
