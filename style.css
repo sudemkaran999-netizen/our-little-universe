@@ -533,3 +533,99 @@ footer span {
     line-height: 1.6;
 }
 
+/* FLOWER GARDEN */
+
+.garden-section {
+    max-width: 950px;
+    margin: 90px auto;
+    padding: 40px 20px;
+}
+
+.garden-heading span {
+    font-size: 40px;
+}
+
+.garden-heading h2 {
+    margin-top: 20px;
+    color: #e0e7ff;
+    font-size: clamp(26px, 5vw, 36px);
+    text-shadow: 0 0 18px #829dff;
+}
+
+.garden-heading p {
+    margin-top: 18px;
+    color: #bdc9ef;
+    line-height: 1.8;
+}
+
+.garden-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.garden-flower {
+    padding: 30px 15px;
+    border: 1px solid #829dff77;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #17264bcc, #29204dcc);
+    box-shadow: 0 0 20px #536cff33;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.garden-flower:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #829dff77;
+}
+
+.flower-icon {
+    font-size: 75px;
+    animation: flowerFloat 3s infinite alternate ease-in-out;
+}
+
+@keyframes flowerFloat {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+}
+
+.garden-flower h3 {
+    margin-top: 20px;
+    color: #e0e7ff;
+    font-size: 22px;
+}
+
+.garden-flower p {
+    margin-top: 10px;
+    color: #bdc9ef;
+}
+
+.garden-flower span {
+    display: block;
+    margin-top: 20px;
+    color: #a9bcff;
+    font-size: 12px;
+}
+
+.flower-message {
+    max-width: 600px;
+    min-height: 110px;
+    margin: 40px auto 0;
+    padding: 25px;
+    border: 1px solid #829dff77;
+    border-radius: 22px;
+    background: #17264bcc;
+    box-shadow: 0 0 25px #536cff44;
+}
+
+.flower-message span {
+    font-size: 30px;
+}
+
+.flower-message p {
+    margin-top: 12px;
+    color: #e0e7ff;
+    line-height: 1.8;
+}
+
