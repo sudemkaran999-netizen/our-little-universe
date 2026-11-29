@@ -1108,3 +1108,68 @@ footer span {
     margin-top: 12px;
 }
 
+/* GİZLİ EVREN */
+.secret-section {
+    max-width: 800px;
+    margin: 70px auto;
+    padding: 35px 20px;
+    text-align: center;
+    color: #e8eaff;
+}
+
+.secret-section h2 {
+    color: #b9caff;
+    font-size: 29px;
+    text-shadow: 0 0 18px #718cff;
+    margin-bottom: 15px;
+}
+
+.secret-intro {
+    color: #c7c9ed;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.secret-box {
+    position: relative;
+    padding: 40px 25px;
+    border: 1px solid #829bda;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #111d3b, #293b63);
+    box-shadow: 0 0 30px #536da655;
+    overflow: hidden;
+}
+
+.secret-stars {
+    color: #c9d8ff;
+    font-size: 25px;
+    letter-spacing: 18px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 12px #b9caff;
+}
+
+.secret-lock {
+    font-size: 55px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 12px #829bda);
+}
+
+.secret-box h3 {
+    color: #c5d5ff;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.secret-box p {
+    color: #e0e6ff;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.secret-decoration {
+    margin-top: 28px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+
