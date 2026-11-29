@@ -270,3 +270,20 @@ document.addEventListener("DOMContentLoaded", function () {
     showQuizQuestion();
 });
 
+function openSecretUniverse() {
+    const password = document.getElementById("secret-password").value
+        .trim()
+        .toLocaleLowerCase("tr-TR");
+
+    const error = document.getElementById("secret-error");
+    const message = document.getElementById("secret-message");
+
+    if (password === "bebeğim") {
+        error.textContent = "";
+        message.style.display = "block";
+    } else {
+        error.textContent = "Bir daha düşün bakalım... 💗";
+        message.style.display = "none";
+    }
+}
+
