@@ -60,3 +60,29 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+// FLOWER GARDEN MESSAGES
+
+function showFlowerMessage(flower) {
+    const messageBox = document.getElementById("flower-message");
+
+    const messages = {
+        lotus: "🪷 Senin güzelliğin, en karanlık gecede bile parlayan bir yıldız gibi. İyi ki varsın. 💙",
+
+        kasim: "🌼 Her mevsimin ayrı bir güzelliği var ama benim en sevdiğim mevsim, senin olduğun mevsim.",
+
+        lilyum: "🌷 Bu çiçek sana küçük bir hatırlatma: Sen benim için çok özelsin. 💙"
+    };
+
+    if (messageBox && messages[flower]) {
+        messageBox.innerHTML = `
+            <span>💙</span>
+            <p>${messages[flower]}</p>
+        `;
+
+        messageBox.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    }
+}
