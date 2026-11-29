@@ -1173,3 +1173,38 @@ footer span {
     letter-spacing: 10px;
 }
 
+/* HELLO KITTY VE YILDIZ TASARIMI */
+.hello-kitty {
+    font-size: 75px;
+    margin: 20px 0;
+    filter: drop-shadow(0 0 15px #ff9bcf);
+    animation: kittyFloat 3s ease-in-out infinite;
+}
+
+.secret-stars {
+    font-size: 25px;
+    color: #ffd8f0;
+    text-shadow: 0 0 15px #ffb6df;
+    letter-spacing: 12px;
+    animation: starGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes kittyFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes starGlow {
+    from {
+        opacity: 0.6;
+    }
+    to {
+        opacity: 1;
+        text-shadow: 0 0 22px #ffb6df;
+    }
+}
+
