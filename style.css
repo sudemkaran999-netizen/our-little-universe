@@ -1208,3 +1208,116 @@ footer span {
     }
 }
 
+/* GİZLİ EVREN GALAKSİSİ */
+.secret-galaxy {
+    position: relative;
+    margin-top: 30px;
+    padding: 35px 20px;
+    border: 1px solid #b58bdc;
+    border-radius: 24px;
+    background: radial-gradient(ellipse at top, #49366f, #172044 65%, #10172f);
+    box-shadow: 0 0 35px #a77bd955;
+    overflow: hidden;
+    text-align: center;
+}
+
+.galaxy-stars {
+    color: #ffe3fa;
+    font-size: 25px;
+    letter-spacing: 12px;
+    text-shadow: 0 0 15px #ffb9e9;
+    animation: galaxyGlow 2s infinite alternate;
+}
+
+.galaxy-kitty {
+    font-size: 65px;
+    margin: 25px 0;
+    filter: drop-shadow(0 0 15px #ff9bd8);
+    animation: kittyFloat 3s ease-in-out infinite;
+}
+
+.secret-galaxy h2 {
+    color: #ffd5f0;
+    text-shadow: 0 0 15px #e99bd2;
+}
+
+.secret-galaxy > p {
+    color: #e7ddff;
+    line-height: 1.8;
+}
+
+.galaxy-hearts {
+    font-size: 25px;
+    margin: 25px 0;
+    letter-spacing: 8px;
+}
+
+.letter-envelope {
+    max-width: 520px;
+    margin: 30px auto 0;
+    padding: 20px;
+    border: 1px solid #e8a9d7;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #47345f, #26375f);
+    box-shadow: 0 0 25px #e99bd244;
+}
+
+.letter-envelope summary {
+    cursor: pointer;
+    list-style: none;
+    color: #ffe3f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.letter-envelope summary::-webkit-details-marker {
+    display: none;
+}
+
+.letter-envelope summary span {
+    font-size: 55px;
+    filter: drop-shadow(0 0 12px #ffacd9);
+}
+
+.letter-envelope summary strong {
+    font-size: 18px;
+}
+
+.letter-envelope summary small {
+    color: #d9c9f5;
+}
+
+.secret-letter {
+    margin-top: 25px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #fff0fa, #e5e9ff);
+    color: #3c315b;
+    line-height: 1.9;
+    text-align: left;
+    animation: letterAppear 0.8s ease;
+}
+
+.secret-letter p {
+    color: #3c315b;
+    margin-bottom: 20px;
+}
+
+.secret-letter h3 {
+    color: #a34d91;
+    text-align: center;
+}
+
+.letter-signature {
+    text-align: center;
+    font-weight: bold;
+    color: #a34d91 !important;
+}
+
+@keyframes galaxyGlow {
+    from { opacity: 0.6; }
+    to { opacity: 1; }
+}
+
