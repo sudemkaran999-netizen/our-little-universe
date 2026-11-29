@@ -948,3 +948,63 @@ footer span {
     font-size: 21px;
 }
 
+/* BİRLİKTE YAPACAKLARIMIZ */
+.future-section {
+    max-width: 1000px;
+    margin: 70px auto;
+    padding: 35px 20px;
+    text-align: center;
+    color: #e8eaff;
+}
+
+.future-section h2 {
+    color: #b9caff;
+    font-size: 28px;
+    text-shadow: 0 0 15px #718cff;
+    margin-bottom: 15px;
+}
+
+.future-intro {
+    color: #c7c9ed;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.future-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.future-card {
+    background: linear-gradient(145deg, #1b2949, #293b63);
+    border: 1px solid #718bc9;
+    border-radius: 18px;
+    padding: 28px 20px;
+    box-shadow: 0 0 18px #536da633;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.future-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 25px #829bda77;
+}
+
+.future-card span {
+    font-size: 38px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.future-card h3 {
+    color: #c5d5ff;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.future-card p {
+    color: #d5dcf5;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
