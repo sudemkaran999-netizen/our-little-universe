@@ -137,7 +137,6 @@ function openLoveJar() {
         messageBox.textContent = messages[randomIndex];
     }
 }
-
 const quizQuestions = [
     {
         question: "Sevgilimin en sevdiği renk hangisi?",
