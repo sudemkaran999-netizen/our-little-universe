@@ -53,3 +53,83 @@ body::before {
         transform: translateY(12px);
     }
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #050b20, #101b3d, #17102d);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+h1 {
+    position: relative;
+    z-index: 2;
+    margin-top: 150px;
+    font-size: clamp(30px, 6vw, 55px);
+    letter-spacing: 4px;
+    color: #dce7ff;
+    text-shadow: 0 0 15px #829dff, 0 0 35px #536cff;
+}
+
+p {
+    position: relative;
+    z-index: 2;
+    margin-top: 25px;
+    font-size: 20px;
+    color: #d8d9ff;
+    letter-spacing: 2px;
+}
+
+#stars-container {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.star {
+    position: absolute;
+    color: #ffffff;
+    font-size: 12px;
+    text-shadow: 0 0 10px #9bbcff;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+.moon {
+    position: fixed;
+    top: 35px;
+    right: 45px;
+    z-index: 2;
+    font-size: 65px;
+    filter: drop-shadow(0 0 20px #dce7ff);
+    animation: moonGlow 3s infinite alternate;
+}
+
+@keyframes moonGlow {
+    from {
+        filter: drop-shadow(0 0 8px #dce7ff);
+    }
+    to {
+        filter: drop-shadow(0 0 28px #dce7ff);
+    }
+}
