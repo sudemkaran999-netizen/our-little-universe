@@ -184,3 +184,89 @@ const quizQuestions = [
     }
 ];
 
+let currentQuestion = 0;
+let quizPoints = 0;
+
+function showQuizQuestion() {
+    const question = quizQuestions[currentQuestion];
+
+    document.getElementById("quiz-progress").textContent =
+        `Soru ${currentQuestion + 1} / ${quizQuestions.length}`;
+
+    document.getElementById("quiz-question").textContent = question.question;
+    document.getElementById("quiz-feedback").textContent = "";
+
+    const optionsBox = document.getElementById("quiz-options");
+    optionsBox.innerHTML = "";
+
+    question.options.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.className = "quiz-option";
+        button.textContent = option;
+
+        button.onclick = function () {
+            if (index === question.correct) {
+                quizPoints++;
+                document.getElementById("quiz-feedback").textContent =
+                    "Doğru cevap! Beni çok iyi tanıyorsun! 💙";
+            } else {
+                document.getElementById("quiz-feedback").textContent =
+                    "Bu sefer olmadı aşkım! 💗";
+            }
+
+            optionsBox.querySelectorAll("button").forEach(btn => {
+                btn.disabled = true;
+            });
+
+            const nextButton = document.createElement("button");
+            nextButton.className = "quiz-option";
+            nextButton.textContent =
+                currentQuestion === quizQuestions.length - 1
+                    ? "Sonucu Gör 💙"
+                    : "Sonraki Soru →";
+
+            nextButton.onclick = function () {
+                currentQuestion++;
+
+                if (currentQuestion < quizQuestions.length) {
+                    showQuizQuestion();
+                } else {
+                    showQuizResult();
+                }
+            };
+
+            optionsBox.appendChild(nextButton);
+        };
+
+        optionsBox.appendChild(button);
+    });
+}
+
+function showQuizResult() {
+    document.getElementById("quiz-progress").textContent =
+        "Yarışma Tamamlandı!";
+
+    document.getElementById("quiz-question").textContent =
+        `${quizQuestions.length} sorudan ${quizPoints} doğru cevap verdin! 💙`;
+
+    document.getElementById("quiz-options").innerHTML =
+        '<button class="quiz-option" onclick="restartQuiz()">Tekrar Oyna ↻</button>';
+
+    document.getElementById("quiz-feedback").textContent =
+        quizPoints === quizQuestions.length
+            ? "Beni benden bile iyi tanıyorsun! 💙"
+            : quizPoints >= 5
+                ? "Beni gerçekten iyi tanıyorsun! 💗"
+                : "Birlikte öğreneceğimiz daha çok şey var! 💜";
+}
+
+function restartQuiz() {
+    currentQuestion = 0;
+    quizPoints = 0;
+    showQuizQuestion();
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    showQuizQuestion();
+});
+
