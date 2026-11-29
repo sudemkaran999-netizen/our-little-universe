@@ -265,3 +265,99 @@ footer span {
     to { opacity: 1; transform: translateY(0); }
 }
 
+/* MUSIC UNIVERSE */
+
+.music-section {
+    margin: 80px auto;
+    padding: 35px 20px;
+    max-width: 750px;
+}
+
+.music-heading span {
+    font-size: 40px;
+}
+
+.music-heading h2 {
+    margin-top: 20px;
+    font-size: clamp(24px, 5vw, 35px);
+    color: #e0e7ff;
+    text-shadow: 0 0 15px #829dff;
+}
+
+.music-heading p {
+    margin-top: 15px;
+    color: #bdc9ef;
+    line-height: 1.7;
+}
+
+.music-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 40px;
+    padding: 25px;
+    border: 1px solid #829dff77;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #17264b, #29204d);
+    box-shadow: 0 0 25px #536cff33;
+    text-align: left;
+}
+
+.album-cover {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #344b8a, #8066ad);
+    font-size: 55px;
+    box-shadow: 0 0 20px #829dff66;
+}
+
+.song-info h3 {
+    color: #f0f3ff;
+    font-size: 21px;
+}
+
+.song-info p {
+    margin-top: 10px;
+    color: #bdc9ef;
+}
+
+.listen-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 20px;
+    border-radius: 25px;
+    background: #536ba8;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.listen-button:hover {
+    background: #8066ad;
+    box-shadow: 0 0 20px #829dff88;
+}
+
+.music-note {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 20px;
+    background: #17264b88;
+    color: #d8d9ff;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+    .music-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
