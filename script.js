@@ -137,3 +137,107 @@ function openLoveJar() {
         messageBox.textContent = messages[randomIndex];
     }
 }
+
+const quizQuestions = [
+    {
+        question: "Ortak kullandığımız kalp rengi hangisi?",
+        options: ["❤️ Kırmızı", "💙 Mavi", "💜 Mor"],
+        correct: 1
+    },
+    {
+        question: "İkimizin de sevdiği takım hangisi?",
+        options: ["Fenerbahçe", "Beşiktaş", "Galatasaray"],
+        correct: 2
+    },
+    {
+        question: "Birlikte en çok ne yapmayı hayal ediyoruz?",
+        options: [
+            "Birlikte yemek yapmak 🍝",
+            "Birlikte ders çalışmak 📚",
+            "Birlikte uyumak 🌙"
+        ],
+        correct: 0
+    }
+];
+
+let currentQuestion = 0;
+let quizPoints = 0;
+
+function showQuizQuestion() {
+    const question = quizQuestions[currentQuestion];
+
+    document.getElementById("quiz-progress").textContent =
+        `Soru ${currentQuestion + 1} / ${quizQuestions.length}`;
+
+    document.getElementById("quiz-question").textContent = question.question;
+    document.getElementById("quiz-feedback").textContent = "";
+
+    const optionsBox = document.getElementById("quiz-options");
+    optionsBox.innerHTML = "";
+
+    question.options.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.className = "quiz-option";
+        button.textContent = option;
+
+        button.onclick = function () {
+            if (index === question.correct) {
+                quizPoints++;
+                document.getElementById("quiz-feedback").textContent =
+                    "Doğru cevap! 💙";
+            } else {
+                document.getElementById("quiz-feedback").textContent =
+                    "Bu sefer olmadı, canın sağ olsun! ✨";
+            }
+
+            optionsBox.querySelectorAll("button").forEach(btn => {
+                btn.disabled = true;
+            });
+
+            const nextButton = document.createElement("button");
+            nextButton.className = "quiz-option";
+            nextButton.textContent =
+                currentQuestion === quizQuestions.length - 1
+                    ? "Sonucu Gör 💙"
+                    : "Sonraki Soru →";
+
+            nextButton.onclick = function () {
+                currentQuestion++;
+
+                if (currentQuestion < quizQuestions.length) {
+                    showQuizQuestion();
+                } else {
+                    showQuizResult();
+                }
+            };
+
+            optionsBox.appendChild(nextButton);
+        };
+
+        optionsBox.appendChild(button);
+    });
+}
+
+function showQuizResult() {
+    document.getElementById("quiz-progress").textContent = "Oyun Tamamlandı!";
+    document.getElementById("quiz-question").textContent =
+        `3 sorudan ${quizPoints} doğru cevap verdin! 💙`;
+
+    document.getElementById("quiz-options").innerHTML =
+        '<button class="quiz-option" onclick="restartQuiz()">Tekrar Oyna ↻</button>';
+
+    document.getElementById("quiz-feedback").textContent =
+        quizPoints === 3
+            ? "Bizim küçük evrenimizi çok iyi tanıyorsun! 🌌"
+            : "Birlikte öğreneceğimiz daha çok güzel şey var! 💗";
+}
+
+function restartQuiz() {
+    currentQuestion = 0;
+    quizPoints = 0;
+    showQuizQuestion();
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    showQuizQuestion();
+});
