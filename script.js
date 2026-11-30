@@ -520,3 +520,59 @@ function enableNotifications() {
         }
     });
 }
+/* DUYGU DURUMU BÖLÜMÜ */
+
+let selectedMoodUser = "";
+
+const moodList = [
+    { emoji: "💗", text: "Seni çok özledim." },
+    { emoji: "🫂", text: "Keşke şu an yanımda olsan." },
+    { emoji: "🥺", text: "Biraz ilgiye ihtiyacım var." },
+    { emoji: "💙", text: "Bugün çok mutluyum." },
+    { emoji: "🌧️", text: "Bugün biraz üzgünüm." },
+    { emoji: "🌙", text: "Biraz yorgunum." },
+    { emoji: "💌", text: "Sana güzel bir şey söylemek istiyorum." },
+    { emoji: "🎵", text: "Bugün sesini duymak istiyorum." }
+];
+
+function selectMoodUser(name) {
+    selectedMoodUser = name;
+
+    const options = document.getElementById("mood-options");
+    const result = document.getElementById("mood-result");
+
+    result.innerHTML = "";
+
+    options.innerHTML = "<h3>Bugün nasıl hissediyorsun? 💙</h3>";
+
+    moodList.forEach((mood, index) => {
+        const button = document.createElement("button");
+
+        button.textContent = mood.emoji + " " + mood.text;
+
+        button.onclick = function () {
+            chooseMood(index);
+        };
+
+        options.appendChild(button);
+    });
+}
+
+function chooseMood(index) {
+    const mood = moodList[index];
+    const result = document.getElementById("mood-result");
+
+    const now = new Date();
+
+    const time = now.toLocaleTimeString("tr-TR", {
+        hour: "2-digit",
+        minute: "2-digit"
+    });
+
+    result.innerHTML = `
+        <h3>${mood.emoji} Duygu Durumun</h3>
+        <p><strong>${selectedMoodUser}</strong></p>
+        <p>${mood.text}</p>
+        <small>Bugün saat ${time}</small>
+    `;
+}
