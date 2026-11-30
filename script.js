@@ -302,3 +302,121 @@ function showLoveKitty() {
     }, 3000);
 }
 
+/* AYLIK GELECEK MEKTUPLARI */
+
+const monthlyLetters = [
+    {
+        date: "2026-12-14",
+        title: "1. Ayımız",
+        message: "Birlikte geçirdiğimiz ilk ayımız... Seninle daha nice güzel aylara. 💙"
+    },
+    {
+        date: "2027-01-14",
+        title: "2. Ayımız",
+        message: "Yeni bir yıl ve seninle biriktireceğimiz yepyeni anılar... 🎀"
+    },
+    {
+        date: "2027-02-14",
+        title: "3. Ayımız",
+        message: "Her geçen gün seni daha yakından tanımak çok güzel. 💗"
+    },
+    {
+        date: "2027-03-14",
+        title: "4. Ayımız",
+        message: "Umarım bugün birlikte gülümseyeceğimiz güzel bir gün olur. 🌙"
+    },
+    {
+        date: "2027-04-14",
+        title: "5. Ayımız",
+        message: "Seninle daha keşfedeceğimiz çok güzel şey var. 💙"
+    },
+    {
+        date: "2027-05-14",
+        title: "6. Ayımız",
+        message: "Yarım yıl... Birlikte daha nice güzel günlere. ✨"
+    },
+    {
+        date: "2027-06-14",
+        title: "7. Ayımız",
+        message: "Seninle geçen her ayın ayrı bir güzelliği var. 🎀"
+    },
+    {
+        date: "2027-07-14",
+        title: "8. Ayımız",
+        message: "Birlikte yazacağımız daha çok hikâye var. 💗"
+    },
+    {
+        date: "2027-08-14",
+        title: "9. Ayımız",
+        message: "Bugün de iyi ki yollarımız kesişmiş diyorum. 💙"
+    },
+    {
+        date: "2027-09-14",
+        title: "10. Ayımız",
+        message: "Seninle biriktirdiğimiz anılar benim için çok kıymetli. 🌷"
+    },
+    {
+        date: "2027-10-14",
+        title: "11. Ayımız",
+        message: "Birinci yılımıza çok az kaldı. Seninle olmak çok güzel. ✨"
+    },
+    {
+        date: "2027-11-14",
+        title: "1. Yılımız",
+        message: "Bir yıl! İyi ki sen, iyi ki biz. Birlikte daha nice yıllara. 💙"
+    }
+];
+
+function renderMonthlyLetters() {
+    const grid = document.getElementById("monthly-letter-grid");
+    if (!grid) return;
+
+    grid.innerHTML = "";
+
+    monthlyLetters.forEach((letter, index) => {
+        const card = document.createElement("button");
+        const today = new Date();
+        const [year, month, day] = letter.date.split("-").map(Number);
+        const letterDate = new Date(year, month - 1, day);
+        const isUnlocked = today >= letterDate;
+
+        card.className = "monthly-envelope";
+        card.disabled = !isUnlocked;
+
+        card.innerHTML = `
+            <span class="envelope-icon">${isUnlocked ? "💌" : "🔒"}</span>
+            <h3>${letter.title}</h3>
+            <p>${isUnlocked ? "Mektubunu aç" : "Açılacağı günü bekliyor..."}</p>
+        `;
+
+        if (isUnlocked) {
+            card.onclick = () => openMonthlyLetter(index);
+        }
+
+        grid.appendChild(card);
+    });
+}
+
+function openMonthlyLetter(index) {
+    const letter = monthlyLetters[index];
+    const content = document.getElementById("monthly-letter-content");
+
+    if (!letter || !content) return;
+
+    content.innerHTML = `
+        <div class="opened-letter">
+            <img src="Göz Kırpan Hello Kitty ve Pembe Fiyonk.png"
+                 alt="Hello Kitty">
+            <h2>${letter.title} 💗</h2>
+            <p>${letter.message}</p>
+            <p>İyi ki sen, iyi ki biz. 💙</p>
+        </div>
+    `;
+
+    content.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+document.addEventListener("DOMContentLoaded", renderMonthlyLetters);
