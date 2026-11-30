@@ -381,7 +381,7 @@ Altı ayımız kutlu olsun. Seni çok seviyorum. ✨`
     {
         date: "2027-06-14",
         title: "7. Ayımız",
-        image: "Pembe Plajda Hello Kitty.png",
+        image: "Hello Kitty’nin Pastel Gün Batımı Kumsalı.png",
         message: `Sevgilim,
 
 Yedinci ayımız... Her ayın kendine ait bir güzelliği var ve bugün yeni bir anımızı kutluyoruz. Seninle ilgili sevdiğim şeylerden biri de en küçük ayrıntıların bile bazen günümü güzelleştirebilmesi.
@@ -393,7 +393,7 @@ Bugün de iyi ki sen diyorum. İyi ki biz. 🎀`
     {
         date: "2027-07-14",
         title: "8. Ayımız",
-       image: "Pembe Denizkizi Hello Kitty.png",
+image: "Gün Batımında Denizkızı Kitty.png",
         message: `Sevgilim,
 
 Sekizinci ayımıza ulaştık. Bazen geleceği düşündüğümde aklıma birlikte yapabileceğimiz o kadar çok şey geliyor ki... Gezmek istediğimiz yerler, denemek istediğimiz yemekler, dinleyeceğimiz şarkılar ve çekilecek fotoğraflar.
@@ -405,7 +405,7 @@ Yeni ayımız bize güzellikler getirsin. Seni seviyorum. 💗`
     {
         date: "2027-08-14",
         title: "9. Ayımız",
-       image: "Mor Galakside Hello Kitty.png",
+       image: "Galaktik Hello Kitty’nin Yıldızlı Rüyası.png",
         message: `Sevgilim,
 
 Dokuz ay oldu. Seninle tanışmış olmanın hayatımdaki güzel tesadüflerden biri olduğunu düşünüyorum. Birbirimizi tanımaya devam etmek, yeni ortak noktalar keşfetmek ve birlikte yeni anılar oluşturmak bana çok güzel geliyor.
@@ -417,7 +417,7 @@ Bugün sana yeniden söylemek istiyorum: Varlığın benim için çok değerli. 
     {
         date: "2027-09-14",
         title: "10. Ayımız",
-        image: "Pembe Pastali Hello Kitty.png",
+       image: "Hello Kitty’nin Pembe 10. Yaş Kutlaması.png",
         message: `Sevgilim,
 
 Onuncu ayımız kutlu olsun. Birlikte geçirdiğimiz zamanın içinde ne çok küçük anı biriktiğini düşünüyorum. Bazen bir mesaj, bazen bir şarkı, bazen de sadece birbirimizi merak etmek... Hepsi bizim hikâyemizin bir parçası.
@@ -429,7 +429,7 @@ Birlikte yazdığımız hikâyenin bu sayfası da çok güzel olsun. 🌷`
     {
         date: "2027-10-14",
         title: "11. Ayımız",
-        image: "Pembe Mektup Tutan Hello Kitty.png",
+        image: "Pembe Aşk Mektuplarıyla Hello Kitty.png",
         message: `Sevgilim,
 
 Birinci yılımıza yalnızca bir ay kaldı. Bunu düşünmek bile bana heyecan veriyor. Bir yıl önce henüz birbirimizi yeni tanıyorduk. Şimdi ise birlikte kutladığımız aylarımız, paylaştığımız anılarımız ve geleceğe dair hayallerimiz var.
