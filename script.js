@@ -309,6 +309,7 @@ const monthlyLetters = [
     {
         date: "2026-12-14",
         title: "1. Ayımız",
+       image: "Pembe Kalpli Sevimli Kedi.png",
         message: `Sevgilim,
 
 Bugün bizim ilk ayımız. Belki takvimde yalnızca bir ay geçti ama seninle konuştuğum, güldüğüm ve seni tanıdığım her gün benim için ayrı bir anıya dönüştü. Bazen bir insanın hayatına girmesiyle günlerin nasıl güzelleşebildiğini seninle anlıyorum.
@@ -320,6 +321,7 @@ Henüz birlikte yaşayacağımız çok fazla şey var. Keşfedeceğimiz yerler, 
     {
         date: "2027-01-14",
         title: "2. Ayımız",
+       image: "Pembe Lalelerle Sevimli Hello Kitty.png",
         message: `Sevgilim,
 
 Yeni bir yılın içindeyiz ve bu yılın güzel anılarından birçoğunda senin de olacağını düşünmek beni mutlu ediyor. Seni tanıdıkça küçük ayrıntılarını, sevdiğin şeyleri ve seni gülümseten anları öğreniyorum. Bunların hepsi benim için çok değerli.
@@ -331,6 +333,7 @@ Umarım bu yıl birlikte yeni yerler keşfeder, bol bol fotoğraf çeker, bazen 
     {
         date: "2027-02-14",
         title: "3. Ayımız",
+       image: "Pembe Yıldızlı Gecede Hello Kitty.png",
         message: `Sevgilim,
 
 Üçüncü ayımıza geldik. Seninle ilgili öğrendiğim her yeni şey, seni biraz daha yakından tanımamı sağlıyor. Bazen aynı şeylere gülmemiz, bazen aynı şarkıları sevmemiz, bazen de küçücük bir ayrıntıda ortak nokta bulmamız beni çok mutlu ediyor.
@@ -342,6 +345,7 @@ Birlikte geçirdiğimiz zamanın kıymetini bilmek istiyorum. Güzel günlerimiz
     {
         date: "2027-03-14",
         title: "4. Ayımız",
+      image: "Dantelli Pembe Kurdeleli Sevimli Kedi.png",
         message: `Sevgilim,
 
 Dört ay... Zamanın nasıl geçtiğini bazen gerçekten anlamıyorum. Seninle konuştuğum günlerin, paylaştığımız küçük şeylerin ve birlikte kurduğumuz hayallerin benim için ne kadar değerli olduğunu bilmeni istiyorum.
@@ -353,6 +357,7 @@ Dördüncü ayımız kutlu olsun. Birlikte daha nice güzel anıya... 🌙`
     {
         date: "2027-04-14",
         title: "5. Ayımız",
+       image: "Sevimli Kış Gecesi Sarılması.png",
         message: `Sevgilim,
 
 Beşinci ayımıza geldik ve sana söylemek istediğim bir şey var: Hayatın içindeki küçük mutlulukları seninle paylaşmayı çok seviyorum. Gün içinde yaşadığım bir şeyi sana anlatmak, senin gününü dinlemek ve bazen hiçbir sebep yokken birbirimize gülümsemek benim için çok kıymetli.
@@ -364,6 +369,7 @@ Seninle kurduğum güzel hayaller için teşekkür ederim. İyi ki varsın. 💙
     {
         date: "2027-05-14",
         title: "6. Ayımız",
+        image: "Sakura Gölünde Hello Kitty.png",
         message: `Sevgilim,
 
 Bugün altı ayımız doluyor. Yarım yıl... Birlikte biriktirdiğimiz anıları düşündüğümde yüzümde kocaman bir gülümseme oluşuyor. İlk konuşmalarımızdan bugüne kadar geçen zamanda hayatımda ne kadar güzel bir yer edindiğini anlatmak kolay değil.
@@ -375,6 +381,7 @@ Altı ayımız kutlu olsun. Seni çok seviyorum. ✨`
     {
         date: "2027-06-14",
         title: "7. Ayımız",
+        image: "Pembe Plajda Hello Kitty.png",
         message: `Sevgilim,
 
 Yedinci ayımız... Her ayın kendine ait bir güzelliği var ve bugün yeni bir anımızı kutluyoruz. Seninle ilgili sevdiğim şeylerden biri de en küçük ayrıntıların bile bazen günümü güzelleştirebilmesi.
@@ -386,6 +393,7 @@ Bugün de iyi ki sen diyorum. İyi ki biz. 🎀`
     {
         date: "2027-07-14",
         title: "8. Ayımız",
+       image: "Pembe Denizkizi Hello Kitty.png",
         message: `Sevgilim,
 
 Sekizinci ayımıza ulaştık. Bazen geleceği düşündüğümde aklıma birlikte yapabileceğimiz o kadar çok şey geliyor ki... Gezmek istediğimiz yerler, denemek istediğimiz yemekler, dinleyeceğimiz şarkılar ve çekilecek fotoğraflar.
@@ -397,6 +405,7 @@ Yeni ayımız bize güzellikler getirsin. Seni seviyorum. 💗`
     {
         date: "2027-08-14",
         title: "9. Ayımız",
+       image: "Mor Galakside Hello Kitty.png",
         message: `Sevgilim,
 
 Dokuz ay oldu. Seninle tanışmış olmanın hayatımdaki güzel tesadüflerden biri olduğunu düşünüyorum. Birbirimizi tanımaya devam etmek, yeni ortak noktalar keşfetmek ve birlikte yeni anılar oluşturmak bana çok güzel geliyor.
@@ -408,6 +417,7 @@ Bugün sana yeniden söylemek istiyorum: Varlığın benim için çok değerli. 
     {
         date: "2027-09-14",
         title: "10. Ayımız",
+        image: "Pembe Pastali Hello Kitty.png",
         message: `Sevgilim,
 
 Onuncu ayımız kutlu olsun. Birlikte geçirdiğimiz zamanın içinde ne çok küçük anı biriktiğini düşünüyorum. Bazen bir mesaj, bazen bir şarkı, bazen de sadece birbirimizi merak etmek... Hepsi bizim hikâyemizin bir parçası.
@@ -419,6 +429,7 @@ Birlikte yazdığımız hikâyenin bu sayfası da çok güzel olsun. 🌷`
     {
         date: "2027-10-14",
         title: "11. Ayımız",
+        image: "Pembe Mektup Tutan Hello Kitty.png",
         message: `Sevgilim,
 
 Birinci yılımıza yalnızca bir ay kaldı. Bunu düşünmek bile bana heyecan veriyor. Bir yıl önce henüz birbirimizi yeni tanıyorduk. Şimdi ise birlikte kutladığımız aylarımız, paylaştığımız anılarımız ve geleceğe dair hayallerimiz var.
@@ -430,6 +441,7 @@ Sonraki mektubumuzda birinci yılımızı kutlayacağız. Seni çok seviyorum. �
     {
         date: "2027-11-14",
         title: "1. Yılımız",
+       image: "12 Ay Tacli Hello Kitty.png",
         message: `Sevgilim,
 
 Bugün tam bir yıl oldu. On iki ay, on iki mektup ve birlikte biriktirdiğimiz kocaman bir anı defteri... Bu son mektubu açarken umarım geçen bütün ayları ve bu küçük sürprizleri hatırlarsın.
