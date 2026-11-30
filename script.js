@@ -440,7 +440,6 @@ Birinci yılımız kutlu olsun. Bu on iki mektup hikâyemizin yalnızca ilk böl
     }
 ];
 
-];
 
 function renderMonthlyLetters() {
     const grid = document.getElementById("monthly-letter-grid");
