@@ -304,67 +304,142 @@ function showLoveKitty() {
 
 /* AYLIK GELECEK MEKTUPLARI */
 
+
 const monthlyLetters = [
     {
         date: "2026-12-14",
         title: "1. Ayımız",
-        message: "Birlikte geçirdiğimiz ilk ayımız... Seninle daha nice güzel aylara. 💙"
+        message: `Sevgilim,
+
+Bugün bizim ilk ayımız. Belki takvimde yalnızca bir ay geçti ama seninle konuştuğum, güldüğüm ve seni tanıdığım her gün benim için ayrı bir anıya dönüştü. Bazen bir insanın hayatına girmesiyle günlerin nasıl güzelleşebildiğini seninle anlıyorum.
+
+Henüz birlikte yaşayacağımız çok fazla şey var. Keşfedeceğimiz yerler, edeceğimiz sohbetler, çekeceğimiz fotoğraflar ve yıllar sonra hatırlayıp gülümseyeceğimiz anılar... Bu ilk ayımızın, güzel bir hikâyenin başlangıcı olmasını diliyorum.
+
+İyi ki yollarımız kesişmiş. İyi ki biz. 💙`
     },
     {
         date: "2027-01-14",
         title: "2. Ayımız",
-        message: "Yeni bir yıl ve seninle biriktireceğimiz yepyeni anılar... 🎀"
+        message: `Sevgilim,
+
+Yeni bir yılın içindeyiz ve bu yılın güzel anılarından birçoğunda senin de olacağını düşünmek beni mutlu ediyor. Seni tanıdıkça küçük ayrıntılarını, sevdiğin şeyleri ve seni gülümseten anları öğreniyorum. Bunların hepsi benim için çok değerli.
+
+Umarım bu yıl birlikte yeni yerler keşfeder, bol bol fotoğraf çeker, bazen hiçbir plan yapmadan sadece sohbet ederiz. Birlikte geçireceğimiz sıradan günlerin bile özel olmasını istiyorum.
+
+İkinci ayımız kutlu olsun. Daha anlatacak çok hikâyemiz var. 🎀`
     },
     {
         date: "2027-02-14",
         title: "3. Ayımız",
-        message: "Her geçen gün seni daha yakından tanımak çok güzel. 💗"
+        message: `Sevgilim,
+
+Üçüncü ayımıza geldik. Seninle ilgili öğrendiğim her yeni şey, seni biraz daha yakından tanımamı sağlıyor. Bazen aynı şeylere gülmemiz, bazen aynı şarkıları sevmemiz, bazen de küçücük bir ayrıntıda ortak nokta bulmamız beni çok mutlu ediyor.
+
+Birlikte geçirdiğimiz zamanın kıymetini bilmek istiyorum. Güzel günlerimizde de zorlandığımız zamanlarda da birbirimizi dinleyebilmeyi, anlamaya çalışmayı ve yan yana durmayı diliyorum.
+
+İyi ki hayatımda böyle güzel bir yerin var. Seni çok seviyorum. 💗`
     },
     {
         date: "2027-03-14",
         title: "4. Ayımız",
-        message: "Umarım bugün birlikte gülümseyeceğimiz güzel bir gün olur. 🌙"
+        message: `Sevgilim,
+
+Dört ay... Zamanın nasıl geçtiğini bazen gerçekten anlamıyorum. Seninle konuştuğum günlerin, paylaştığımız küçük şeylerin ve birlikte kurduğumuz hayallerin benim için ne kadar değerli olduğunu bilmeni istiyorum.
+
+Bir gün deniz kenarında yan yana oturup uzun uzun sohbet etmeyi hayal ediyorum. Belki sevdiğimiz şarkılar çalar, belki gün batımını izleriz. Büyük planlara gerek kalmadan, sadece birlikte olduğumuz için güzel gelen bir gün olsun istiyorum.
+
+Dördüncü ayımız kutlu olsun. Birlikte daha nice güzel anıya... 🌙`
     },
     {
         date: "2027-04-14",
         title: "5. Ayımız",
-        message: "Seninle daha keşfedeceğimiz çok güzel şey var. 💙"
+        message: `Sevgilim,
+
+Beşinci ayımıza geldik ve sana söylemek istediğim bir şey var: Hayatın içindeki küçük mutlulukları seninle paylaşmayı çok seviyorum. Gün içinde yaşadığım bir şeyi sana anlatmak, senin gününü dinlemek ve bazen hiçbir sebep yokken birbirimize gülümsemek benim için çok kıymetli.
+
+Umarım zaman geçtikçe birbirimizi daha iyi tanırız. Birbirimizin hayallerini, korkularını, sevdiği şeyleri ve küçük alışkanlıklarını öğreniriz. Her gün birbirimize yeni bir şey katabiliriz.
+
+Seninle kurduğum güzel hayaller için teşekkür ederim. İyi ki varsın. 💙`
     },
     {
         date: "2027-05-14",
         title: "6. Ayımız",
-        message: "Yarım yıl... Birlikte daha nice güzel günlere. ✨"
+        message: `Sevgilim,
+
+Bugün altı ayımız doluyor. Yarım yıl... Birlikte biriktirdiğimiz anıları düşündüğümde yüzümde kocaman bir gülümseme oluşuyor. İlk konuşmalarımızdan bugüne kadar geçen zamanda hayatımda ne kadar güzel bir yer edindiğini anlatmak kolay değil.
+
+Birlikte daha çok yemek yapalım, yeni yerler keşfedelim, fotoğraflar çekelim ve bazen sadece evde oturup sevdiğimiz şeylerle vakit geçirelim. Hayallerimizin hepsini bir günde gerçekleştirmemize gerek yok; önümüzde onları yaşayacağımız daha çok zaman olsun.
+
+Altı ayımız kutlu olsun. Seni çok seviyorum. ✨`
     },
     {
         date: "2027-06-14",
         title: "7. Ayımız",
-        message: "Seninle geçen her ayın ayrı bir güzelliği var. 🎀"
+        message: `Sevgilim,
+
+Yedinci ayımız... Her ayın kendine ait bir güzelliği var ve bugün yeni bir anımızı kutluyoruz. Seninle ilgili sevdiğim şeylerden biri de en küçük ayrıntıların bile bazen günümü güzelleştirebilmesi.
+
+Umarım önümüzdeki aylarda birlikte çok güleriz, yeni şeyler deneriz ve güzel anılar biriktiririz. Birbirimize karşı anlayışımızı hiç kaybetmeyelim. Çünkü benim için güzel bir ilişkinin en önemli parçalarından biri, iki kişinin birbirini gerçekten dinlemesi ve önemsemesi.
+
+Bugün de iyi ki sen diyorum. İyi ki biz. 🎀`
     },
     {
         date: "2027-07-14",
         title: "8. Ayımız",
-        message: "Birlikte yazacağımız daha çok hikâye var. 💗"
+        message: `Sevgilim,
+
+Sekizinci ayımıza ulaştık. Bazen geleceği düşündüğümde aklıma birlikte yapabileceğimiz o kadar çok şey geliyor ki... Gezmek istediğimiz yerler, denemek istediğimiz yemekler, dinleyeceğimiz şarkılar ve çekilecek fotoğraflar.
+
+Birlikte yaşadığımız her güzel anın değerini bilmek istiyorum. Her şeyin kusursuz olmasına gerek yok. Bazen planlarımız değişebilir, bazen yorulabiliriz. Önemli olan birbirimize karşı dürüst, nazik ve anlayışlı kalabilmek.
+
+Yeni ayımız bize güzellikler getirsin. Seni seviyorum. 💗`
     },
     {
         date: "2027-08-14",
         title: "9. Ayımız",
-        message: "Bugün de iyi ki yollarımız kesişmiş diyorum. 💙"
+        message: `Sevgilim,
+
+Dokuz ay oldu. Seninle tanışmış olmanın hayatımdaki güzel tesadüflerden biri olduğunu düşünüyorum. Birbirimizi tanımaya devam etmek, yeni ortak noktalar keşfetmek ve birlikte yeni anılar oluşturmak bana çok güzel geliyor.
+
+Bir gün bu mektupların hepsini tekrar okuyacağımızı düşünüyorum. Belki o zaman bazı cümlelere gülümser, bazı anıları yeniden hatırlarız. Şimdiden o günü hayal etmek bile güzel.
+
+Bugün sana yeniden söylemek istiyorum: Varlığın benim için çok değerli. İyi ki hayatımdasın. 💙`
     },
     {
         date: "2027-09-14",
         title: "10. Ayımız",
-        message: "Seninle biriktirdiğimiz anılar benim için çok kıymetli. 🌷"
+        message: `Sevgilim,
+
+Onuncu ayımız kutlu olsun. Birlikte geçirdiğimiz zamanın içinde ne çok küçük anı biriktiğini düşünüyorum. Bazen bir mesaj, bazen bir şarkı, bazen de sadece birbirimizi merak etmek... Hepsi bizim hikâyemizin bir parçası.
+
+Dilerim birbirimizin yanında kendimiz gibi olabildiğimiz, düşüncelerimizi rahatça paylaşabildiğimiz ve birlikte büyüyebildiğimiz bir ilişki yaşarız. Sana anlatacaklarımın, seninle paylaşmak istediğim hayallerimin hiç bitmemesini diliyorum.
+
+Birlikte yazdığımız hikâyenin bu sayfası da çok güzel olsun. 🌷`
     },
     {
         date: "2027-10-14",
         title: "11. Ayımız",
-        message: "Birinci yılımıza çok az kaldı. Seninle olmak çok güzel. ✨"
+        message: `Sevgilim,
+
+Birinci yılımıza yalnızca bir ay kaldı. Bunu düşünmek bile bana heyecan veriyor. Bir yıl önce henüz birbirimizi yeni tanıyorduk. Şimdi ise birlikte kutladığımız aylarımız, paylaştığımız anılarımız ve geleceğe dair hayallerimiz var.
+
+Bu mektupları senin için hazırlarken her ay sana küçük bir sürpriz bırakmak istedim. Umarım her birini açtığında yüzünde küçük de olsa bir gülümseme oluşur. Çünkü bunların her biri sana söylemek istediğim güzel şeylerin bir parçası.
+
+Sonraki mektubumuzda birinci yılımızı kutlayacağız. Seni çok seviyorum. ✨`
     },
     {
         date: "2027-11-14",
         title: "1. Yılımız",
-        message: "Bir yıl! İyi ki sen, iyi ki biz. Birlikte daha nice yıllara. 💙"
+        message: `Sevgilim,
+
+Bugün tam bir yıl oldu. On iki ay, on iki mektup ve birlikte biriktirdiğimiz kocaman bir anı defteri... Bu son mektubu açarken umarım geçen bütün ayları ve bu küçük sürprizleri hatırlarsın.
+
+Bir yıl boyunca birbirimizi tanıdık, paylaştık, güldük ve kendi hikâyemizi yazdık. Benim dileğim, bundan sonra da birbirimize karşı sevgimizi ve saygımızı korumamız. Birlikte daha nice yeni başlangıçlar yapmamız, yeni yerler görmemiz ve yıllar sonra dönüp baktığımızda güzel anılarla dolu bir geçmişimizin olması.
+
+Birinci yılımız kutlu olsun. Bu on iki mektup hikâyemizin yalnızca ilk bölümü olsun. İyi ki sen, iyi ki biz. Seni çok seviyorum. 💙`
     }
+];
+
 ];
 
 function renderMonthlyLetters() {
