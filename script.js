@@ -286,4 +286,19 @@ function openSecretUniverse() {
         message.style.display = "none";
     }
 }
+function showLoveKitty() {
+    const kitty = document.createElement("div");
+    kitty.className = "love-kitty-pop";
+
+    kitty.innerHTML = `
+        <img src="Göz Kırpan Hello Kitty ve Pembe Fiyonk.png" alt="Hello Kitty">
+        <span>💗</span>
+    `;
+
+    document.body.appendChild(kitty);
+
+    setTimeout(() => {
+        kitty.remove();
+    }, 3000);
+}
 
