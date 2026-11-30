@@ -1370,4 +1370,36 @@ main {
         opacity: 0.8;
     }
 }
+.love-kitty-pop {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    animation: kittySurprise 3s ease forwards;
+    pointer-events: none;
+    text-align: center;
+}
 
+.love-kitty-pop img {
+    width: 160px;
+    filter: drop-shadow(0 0 18px #ff9bdc);
+}
+
+.love-kitty-pop span {
+    display: block;
+    font-size: 35px;
+    animation: heartFloat 1s infinite alternate;
+}
+
+@keyframes kittySurprise {
+    0% { opacity: 0; scale: 0.3; }
+    20% { opacity: 1; scale: 1.1; }
+    75% { opacity: 1; scale: 1; }
+    100% { opacity: 0; scale: 0.5; }
+}
+
+@keyframes heartFloat {
+    from { transform: translateY(0); }
+    to { transform: translateY(-12px); }
+}
