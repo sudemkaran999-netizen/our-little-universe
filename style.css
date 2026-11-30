@@ -1497,3 +1497,119 @@ main {
         padding: 18px 8px;
     }
 }
+/* DUYGU DURUMU - OUR LITTLE UNIVERSE */
+
+.mood-section {
+    position: relative;
+    text-align: center;
+    padding: 55px 25px;
+    margin: 35px auto;
+    max-width: 850px;
+    border-radius: 28px;
+    background: linear-gradient(145deg, #101b3d, #25204d, #30204b);
+    border: 1px solid rgba(174, 166, 255, 0.35);
+    box-shadow: 0 0 30px rgba(117, 130, 255, 0.18);
+    overflow: hidden;
+}
+
+.mood-section > span {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.mood-section h2 {
+    color: #e2dcff;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.mood-section p {
+    color: #d5d5f5;
+    line-height: 1.7;
+}
+
+.mood-user {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 28px 0;
+}
+
+.mood-user button,
+.mood-options button {
+    border: 1px solid rgba(190, 180, 255, 0.4);
+    border-radius: 18px;
+    padding: 13px 22px;
+    color: #fff;
+    background: rgba(133, 126, 210, 0.2);
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+
+.mood-user button:hover,
+.mood-options button:hover {
+    background: rgba(155, 145, 255, 0.4);
+    transform: translateY(-3px);
+    box-shadow: 0 0 18px rgba(177, 166, 255, 0.35);
+}
+
+.mood-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.mood-options h3 {
+    width: 100%;
+    color: #e5ddff;
+}
+
+.mood-result {
+    margin: 30px auto 0;
+    padding: 22px;
+    max-width: 450px;
+    border-radius: 20px;
+    background: rgba(190, 180, 255, 0.12);
+    border: 1px solid rgba(190, 180, 255, 0.3);
+    color: white;
+    animation: moodAppear 0.5s ease;
+}
+
+.mood-result h3 {
+    color: #f0d7ff;
+}
+
+.mood-result small {
+    color: #c7c5ed;
+}
+
+@keyframes moodAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .mood-section {
+        padding: 35px 15px;
+        margin: 25px 12px;
+    }
+
+    .mood-section h2 {
+        font-size: 22px;
+    }
+
+    .mood-options button {
+        width: 100%;
+    }
+}
