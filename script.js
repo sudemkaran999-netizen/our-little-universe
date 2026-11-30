@@ -321,7 +321,7 @@ Henüz birlikte yaşayacağımız çok fazla şey var. Keşfedeceğimiz yerler, 
     {
         date: "2027-01-14",
         title: "2. Ayımız",
-       image: "Pembe Lalelerle Sevimli Hello Kitty.png",
+      image: "Pembe Lalelerle Sevimli Hello Kitty.png",
         message: `Sevgilim,
 
 Yeni bir yılın içindeyiz ve bu yılın güzel anılarından birçoğunda senin de olacağını düşünmek beni mutlu ediyor. Seni tanıdıkça küçük ayrıntılarını, sevdiğin şeyleri ve seni gülümseten anları öğreniyorum. Bunların hepsi benim için çok değerli.
@@ -357,7 +357,7 @@ Dördüncü ayımız kutlu olsun. Birlikte daha nice güzel anıya... 🌙`
     {
         date: "2027-04-14",
         title: "5. Ayımız",
-       image: "Sevimli Kış Gecesi Sarılması.png",
+      image: "Sevimli Kış Gecesi Sarılması.png",
         message: `Sevgilim,
 
 Beşinci ayımıza geldik ve sana söylemek istediğim bir şey var: Hayatın içindeki küçük mutlulukları seninle paylaşmayı çok seviyorum. Gün içinde yaşadığım bir şeyi sana anlatmak, senin gününü dinlemek ve bazen hiçbir sebep yokken birbirimize gülümsemek benim için çok kıymetli.
@@ -369,7 +369,7 @@ Seninle kurduğum güzel hayaller için teşekkür ederim. İyi ki varsın. 💙
     {
         date: "2027-05-14",
         title: "6. Ayımız",
-        image: "Sakura Gölünde Hello Kitty.png",
+       image: "Sakura Gölünde Hello Kitty.png",
         message: `Sevgilim,
 
 Bugün altı ayımız doluyor. Yarım yıl... Birlikte biriktirdiğimiz anıları düşündüğümde yüzümde kocaman bir gülümseme oluşuyor. İlk konuşmalarımızdan bugüne kadar geçen zamanda hayatımda ne kadar güzel bir yer edindiğini anlatmak kolay değil.
@@ -441,7 +441,7 @@ Sonraki mektubumuzda birinci yılımızı kutlayacağız. Seni çok seviyorum. �
     {
         date: "2027-11-14",
         title: "1. Yılımız",
-       image: "12 Ay Tacli Hello Kitty.png",
+      image: "12. Ayın Kawaii Prensesi.png",
         message: `Sevgilim,
 
 Bugün tam bir yıl oldu. On iki ay, on iki mektup ve birlikte biriktirdiğimiz kocaman bir anı defteri... Bu son mektubu açarken umarım geçen bütün ayları ve bu küçük sürprizleri hatırlarsın.
