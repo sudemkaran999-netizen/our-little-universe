@@ -1,15 +1,5 @@
 
-const firebaseConfig = {
-apiKey: "AIzaSyCq7_HVF8S3Pe7YWGMZ_opQCm1UeUbUIas",
-    authDomain: "our-little-universe-749f5.firebaseapp.com",
-    projectId: "our-little-universe-749f5",
-    storageBucket: "our-little-universe-749f5.firebasestorage.app",
-    messagingSenderId: "170972399812",
-    appId: "1:170972399812:web:50185b4d08f30981c56191"
-};
 
-const firebaseApp = firebase.initializeApp(firebaseConfig);
-const messaging = firebase.messaging();
 document.addEventListener("DOMContentLoaded", function () {
 
     // YILDIZLAR
