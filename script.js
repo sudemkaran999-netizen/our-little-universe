@@ -504,3 +504,19 @@ function openMonthlyLetter(index) {
 }
 
 document.addEventListener("DOMContentLoaded", renderMonthlyLetters);
+/* BİLDİRİM İZNİ */
+
+function enableNotifications() {
+    if (!("Notification" in window)) {
+        alert("Tarayıcın bildirimleri desteklemiyor.");
+        return;
+    }
+
+    Notification.requestPermission().then((permission) => {
+        if (permission === "granted") {
+            alert("Bildirim izni açıldı! 💙");
+        } else {
+            alert("Bildirim izni verilmedi.");
+        }
+    });
+}
