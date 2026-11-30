@@ -105,7 +105,7 @@ function sendLove() {
 
     if (messageBox && animationBox) {
         messageBox.textContent = messages[randomIndex];
-
+showLoveKitty();
         animationBox.textContent = "💗 💙 💜 💗 💙";
 
         setTimeout(function () {
