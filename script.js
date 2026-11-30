@@ -490,8 +490,7 @@ function openMonthlyLetter(index) {
 
     content.innerHTML = `
         <div class="opened-letter">
-            <img src="Göz Kırpan Hello Kitty ve Pembe Fiyonk.png"
-                 alt="Hello Kitty">
+           <img src="${letter.image}" alt="Hello Kitty">
             <h2>${letter.title} 💗</h2>
             <p>${letter.message}</p>
             <p>İyi ki sen, iyi ki biz. 💙</p>
