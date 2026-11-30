@@ -1403,3 +1403,97 @@ main {
     from { transform: translateY(0); }
     to { transform: translateY(-12px); }
 }
+/* AYLIK MEKTUPLAR */
+.monthly-letters-section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.monthly-letters-heading {
+    margin-bottom: 35px;
+}
+
+.monthly-letter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.monthly-envelope {
+    background: linear-gradient(145deg, #fff0f6, #f8dce9);
+    border: 1px solid #f3b9d1;
+    border-radius: 16px;
+    padding: 25px 15px;
+    min-height: 145px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(20, 15, 50, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: #55334c;
+}
+
+.monthly-envelope:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(255, 160, 200, 0.3);
+}
+
+.monthly-envelope .envelope-icon {
+    font-size: 42px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.monthly-envelope h3 {
+    margin: 5px 0;
+}
+
+.monthly-envelope p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.monthly-letter-content {
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.opened-letter {
+    background: #fff5f8;
+    color: #493448;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: letterOpen 0.7s ease;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.opened-letter img {
+    display: block;
+    width: 110px;
+    margin: 0 auto 20px;
+    filter: drop-shadow(0 4px 8px #f5a8ca);
+}
+
+@keyframes letterOpen {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 600px) {
+    .monthly-letter-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .monthly-envelope {
+        padding: 18px 8px;
+    }
+}
