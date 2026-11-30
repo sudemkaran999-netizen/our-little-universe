@@ -516,11 +516,41 @@ function openMonthlyLetter(index) {
 document.addEventListener("DOMContentLoaded", renderMonthlyLetters);
 /* BİLDİRİM İZNİ */
 
-function enableNotifications() {
+async function enableNotifications() {
     if (!("Notification" in window)) {
         alert("Tarayıcın bildirimleri desteklemiyor.");
         return;
     }
+
+    try {
+        const permission = await Notification.requestPermission();
+
+        if (permission !== "granted") {
+            alert("Bildirim izni verilmedi.");
+            return;
+        }
+
+        const registration = await navigator.serviceWorker.register(
+            "/our-little-universe/firebase-messaging-sw.js"
+        );
+
+        const token = await messaging.getToken({
+            vapidKey: "BM-eE_cKRk6m5Rh43JCMTGac5nNYi69FgJmI1wCGghMfWzAeNbyRtIy4UW_69YlSPOP_LH6lomkOHjtO6wBm-XM",
+            serviceWorkerRegistration: registration
+        });
+
+        if (token) {
+            console.log("Bildirim cihaz kaydı başarılı.");
+            alert("Bildirim kaydın oluşturuldu! 💙");
+        } else {
+            alert("Bildirim cihaz kaydı oluşturulamadı.");
+        }
+
+    } catch (error) {
+        console.error("Bildirim hatası:", error);
+        alert("Bildirim kurulurken bir hata oluştu.");
+    }
+}
 
     Notification.requestPermission().then((permission) => {
         if (permission === "granted") {
