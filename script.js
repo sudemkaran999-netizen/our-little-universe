@@ -1,7 +1,7 @@
 
 const firebaseConfig = {
- apiKey: "Firebase'de gördüğün API anahtarı",
-    authDomain: "Firebase'de gördüğün Auth Domain",
+apiKey: "AIzaSyCq7_HVF8S3Pe7YWGMZ_opQCm1UeUbUIas",
+    authDomain: "our-little-universe-749f5.firebaseapp.com",
     projectId: "our-little-universe-749f5",
     storageBucket: "our-little-universe-749f5.firebasestorage.app",
     messagingSenderId: "170972399812",
