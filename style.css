@@ -1329,3 +1329,45 @@ footer span {
     border-radius: 15px;
 }
 
+/* HAREKET EDEN YILDIZLI GALAKSİ */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.55;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, white 99%, transparent),
+        radial-gradient(2px 2px at 150px 80px, #b9d9ff 99%, transparent),
+        radial-gradient(3px 3px at 280px 180px, white 99%, transparent),
+        radial-gradient(2px 2px at 400px 50px, #e6caff 99%, transparent),
+        radial-gradient(2px 2px at 550px 220px, white 99%, transparent);
+    background-size: 600px 300px;
+    animation: starDrift 35s linear infinite,
+               starTwinkle 3s ease-in-out infinite alternate;
+}
+
+main {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes starDrift {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 600px 300px;
+    }
+}
+
+@keyframes starTwinkle {
+    from {
+        opacity: 0.3;
+    }
+    to {
+        opacity: 0.8;
+    }
+}
+
