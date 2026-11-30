@@ -535,13 +535,12 @@ async function enableNotifications() {
         );
 
         const token = await messaging.getToken({
-            vapidKey: "BM-eE_cKRk6m5Rh43JCMTGac5nNYi69FgJmI1wCGghMfWzAeNbyRtIy4UW_69YlSPOP_LH6lomkOHjtO6wBm-XM",
+            vapidKey: "YENI_VAPID_ANAHTARINI_BURAYA_YAZ",
             serviceWorkerRegistration: registration
         });
 
         if (token) {
-            console.log("Bildirim cihaz kaydı başarılı.");
-            alert("Bildirim kaydın oluşturuldu! 💙");
+            alert("Bildirim cihaz kaydın oluşturuldu! 💙");
         } else {
             alert("Bildirim cihaz kaydı oluşturulamadı.");
         }
@@ -550,15 +549,6 @@ async function enableNotifications() {
         console.error("Bildirim hatası:", error);
         alert("Bildirim kurulurken bir hata oluştu.");
     }
-}
-
-    Notification.requestPermission().then((permission) => {
-        if (permission === "granted") {
-            alert("Bildirim izni açıldı! 💙");
-        } else {
-            alert("Bildirim izni verilmedi.");
-        }
-    });
 }
 /* DUYGU DURUMU BÖLÜMÜ */
 
