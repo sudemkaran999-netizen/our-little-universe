@@ -1,0 +1,11 @@
+{
+  "name": "Our Little Universe",
+  "short_name": "Our Universe",
+  "description": "Sudem ve Nisa'nın küçük evreni 💙",
+  "start_url": "/our-little-universe/",
+  "scope": "/our-little-universe/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080f27",
+  "theme_color": "#101b3d"
+}
