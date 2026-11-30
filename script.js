@@ -452,7 +452,7 @@ function renderMonthlyLetters() {
         const today = new Date();
         const [year, month, day] = letter.date.split("-").map(Number);
         const letterDate = new Date(year, month - 1, day);
-      const isUnlocked = true;
+     const isUnlocked = today >= letterDate;
 
         card.className = "monthly-envelope";
         card.disabled = !isUnlocked;
